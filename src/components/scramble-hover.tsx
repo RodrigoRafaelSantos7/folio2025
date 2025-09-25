@@ -201,6 +201,7 @@ const ScrambleHover: React.FC<ScrambleHoverProps> = ({
     sequential,
     revealDirection,
     maxIterations,
+    revealedIndices,
   ]);
 
   const renderText = () => {
