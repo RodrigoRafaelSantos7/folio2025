@@ -12,10 +12,12 @@
     "typecheck": "tsc --noEmit"
   },
   "lint-staged": {
-    ".{ts,js}": "eslint — cache — fix",
-    ".{ts,js,css,md}": "prettier — write",
-    ".js": "eslint — cache — fix",
-    ".{js,css,md}": "prettier — write"
+    "*.{js,jsx,ts,tsx}": [
+      "eslint --fix"
+    ],
+    "*.{js,jsx,ts,tsx,json,css,md}": [
+      "prettier --write"
+    ]
   },
   "dependencies": {
     "clsx": "^2.1.1",
